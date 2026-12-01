@@ -1,0 +1,321 @@
+
+/* MAIN PAGE */
+
+.about-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 55px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+}
+
+
+/* MAIN BOX */
+
+.about-main-box {
+    width: 100%;
+    max-width: 1000px;
+
+    min-height: 700px;
+
+    padding: 50px 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+      background: rgba(195, 232, 241, 0.9);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 110, 180, 0.12),
+        inset 0 0 25px rgba(255, 255, 255, 0.4);
+
+    backdrop-filter: blur(15px);
+
+    box-sizing: border-box;
+}
+
+
+/* CONTENT */
+
+.about-content {
+    width: 100%;
+    max-width: 800px;
+}
+
+
+/* TITLE */
+
+.about-title {
+    font-size: 39px;
+    font-weight: 800;
+
+    color: #071c58;
+
+    margin: 0 0 5px;
+}
+
+.about-title span {
+    background: linear-gradient(
+        120deg,
+        #0878d1,
+        #04bfe5
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+}
+
+
+/* TITLE LINE */
+
+.title-line {
+    width: 110px;
+    height: 6px;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #0877d1,
+        #04d5e9
+    );
+
+    margin-bottom: 25px;
+}
+
+
+/* ABOUT ITEMS */
+
+.about-item {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 17px 0;
+
+    border-bottom: 1px solid rgba(10, 100, 160, 0.22);
+
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        transform 0.8s ease,
+        background 0.3s ease;
+}
+
+
+/* LEFT SIDE ANIMATION */
+
+.about-item:nth-child(odd) {
+    transform: translateX(-70px);
+}
+
+
+/* RIGHT SIDE ANIMATION */
+
+.about-item:nth-child(even) {
+    transform: translateX(70px);
+}
+
+
+/* ANIMATION ACTIVE */
+
+.about-item.row-animations {
+    transform: translateX(0);
+}
+
+
+.about-item:last-child {
+    border-bottom: none;
+}
+
+
+/* SMALL ICON BOX */
+
+.about-icon {
+    min-width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  
+
+    border: 1px solid #ffffff;
+
+    border-radius: 13px;
+
+    box-shadow: 0 4px 12px rgba(0, 130, 210, 0.10);
+}
+
+.about-icon svg {
+    width: 27px;
+    height: 27px;
+
+    color: #0879c5;
+
+    stroke-width: 2.2;
+}
+
+
+/* TEXT */
+
+.about-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-info h2 {
+    font-size: 19px;
+    font-weight: 750;
+
+    color: #092b67;
+
+    margin: 0 0 7px;
+}
+
+.about-info p {
+    color: #073d78;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* STRENGTHS */
+
+.about-strengths {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 7px 15px;
+}
+
+.about-strengths span {
+    color: #073d78;
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.about-strengths span::before {
+    content: "•";
+
+    color: #078bd0;
+
+    font-weight: bold;
+
+    margin-right: 6px;
+}
+
+
+/* HOVER */
+
+.about-item:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .about-page {
+        padding: 45px 5%;
+    }
+
+    .about-main-box {
+        min-height: auto;
+        padding: 40px 30px;
+    }
+
+    .about-title {
+        font-size: 45px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+    .about-page {
+        padding: 35px 5%;
+    }
+
+    .about-main-box {
+        padding: 30px 18px;
+        border-radius: 20px;
+    }
+
+    .about-title {
+        font-size: 38px;
+    }
+
+    .about-item {
+        gap: 12px;
+        padding: 16px 0;
+    }
+
+    .about-item:nth-child(odd) {
+        transform: translateX(-25px);
+    }
+
+    .about-item:nth-child(even) {
+        transform: translateX(25px);
+    }
+
+    .about-item.row-animations {
+        transform: translateX(0);
+    }
+
+    .about-icon {
+        min-width: 45px;
+        height: 45px;
+        border-radius: 10px;
+    }
+
+    .about-icon svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .about-info h2 {
+        font-size: 16px;
+    }
+
+    .about-info p {
+        font-size: 12px;
+    }
+
+    .about-strengths {
+        gap: 6px 9px;
+    }
+
+    .about-strengths span {
+        font-size: 11px;
+    }
+
+}

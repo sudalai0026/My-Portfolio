@@ -1,0 +1,166 @@
+.skills-page {
+    min-height: 100vh;
+    padding: 60px 8%;
+    background: transparent;
+    color: rgb(25, 74, 102);
+}
+
+.skills-page h1 {
+    text-align: center;
+    font-size: 42px;
+    color: #14496d;
+    margin-bottom: 50px;
+}
+
+.skill-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: rgba(195, 232, 241, 0.9);
+    align-items: center;
+    gap: 25px;
+    border-radius: 20px;
+    padding: 35px 15px;
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 110, 180, 0.12),
+        inset 0 0 25px rgba(255, 255, 255, 0.4);
+
+    backdrop-filter: blur(15px);
+
+    box-sizing: border-box;
+    margin-bottom: 10px;
+
+    /* Scroll Animation */
+    opacity: 0;
+    transform: translateY(-50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.skill-row.show-skill {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Skill Information */
+
+.skill-info span {
+    color: #030e6b;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.skill-info h2 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+.skill-info p {
+    color: #1a46be;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Skill Logos */
+
+.skill-logos {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.logo-item {
+    width: 95px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.logo-item:hover {
+    transform: translateY(-5px);
+
+}
+
+
+.logo-item img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.logo-item p {
+    color: #0d3379;
+    font-size: 14px;
+}
+
+/* Text Technology Boxes */
+
+.text-logo {
+    min-height: 55px;
+    padding: 10px;
+    background: transparent;
+    border-radius: 10px;
+    justify-content: center;
+    transition: 0.3s ease;
+    box-sizing: border-box;
+}
+
+.text-logo p {
+    font-size: 14px;
+
+    color: #0d3379;
+}
+
+.text-logo:hover {
+    transform: translateY(-5px);
+
+}
+
+/* Extra Skills */
+
+.skill-extra {
+    grid-column: 2;
+    color: #4560aa;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .skills-page {
+        padding: 40px 5%;
+    }
+
+    .skills-page h1 {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .skill-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 28px 5px;
+    }
+
+    .skill-info h2 {
+        font-size: 21px;
+    }
+
+    .skill-logos {
+        gap: 20px;
+    }
+
+    .skill-extra {
+        grid-column: 1;
+    }
+
+}

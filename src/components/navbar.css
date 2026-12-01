@@ -1,0 +1,172 @@
+
+
+
+.navbar {
+    width: 97%;
+    min-height: 70px;
+    padding: 12px 5%;
+
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    position: sticky;
+    top: 12px;
+    z-index: 1000;
+
+    margin: 12px auto;
+
+    background: rgba(236, 248, 250, 0.35);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(20, 130, 180, 0.2);
+}
+
+/* LOGO */
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #07518a;
+    font-size: 25px;
+    font-weight: 750;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav-brand svg {
+    width: 35px;
+    height: 35px;
+    stroke-width: 2.5;
+    color: #087bc2;
+}
+
+/* MENU */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* MENU LINKS */
+
+.nav-link {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 0;
+
+    color: #16486c;
+    font-size: 15px;
+    font-weight: 600;
+
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* ICONS */
+
+.nav-link svg {
+    width: 19px;
+    height: 19px;
+    stroke-width: 2;
+}
+
+/* UNDERLINE */
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: 3px;
+
+    width: 0;
+    height: 2px;
+
+    background: #087fc1;
+    border-radius: 5px;
+
+    transition: 0.3s ease;
+}
+
+/* ACTIVE LINK */
+
+.nav-link.active {
+    color: #0875b5;
+}
+
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* HOVER */
+
+.nav-link:hover {
+    color: #0875b5;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        padding: 12px 4%;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 10px;
+    }
+
+    .nav-brand {
+        font-size: 23px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+        gap: 5px;
+        padding: 8px 0;
+    }
+
+    .nav-link svg {
+        width: 16px;
+        height: 16px;
+    }
+
+}

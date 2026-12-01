@@ -1,0 +1,228 @@
+.education-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 7%;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.education-header {
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.education-header h1 {
+    color: #0e345f;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.education-header h3 {
+    color: #4284cf;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+/* TIMELINE */
+
+.education-timeline {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    gap: 35px 80px;
+}
+
+/* CENTER LINE */
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #4889b4;
+    transform: translateX(-50%);
+}
+
+/* EDUCATION CARD */
+
+.education-card {
+    width: 55%;
+    position: relative;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    background: rgba(195, 232, 241, 0.9);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 110, 180, 0.12),
+        inset 0 0 25px rgba(255, 255, 255, 0.4);
+
+    backdrop-filter: blur(15px);
+
+    box-sizing: border-box;
+
+    /* Card Scroll Animation */
+
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.education-card.show-animation {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* LEFT AND RIGHT ALIGNMENT */
+
+.education-card:nth-child(odd) {
+    align-self: flex-start;
+    right: 95px;
+}
+
+.education-card:nth-child(even) {
+    align-self: flex-end;
+    left: 97px;
+}
+
+/* NUMBER CIRCLE */
+
+.education-number {
+    position: absolute;
+    top: 25px;
+    right: -61px;
+
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #b7dbf0;
+    color: #14496d;
+
+    border: 2px solid #39bbf3;
+    border-radius: 50%;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.education-card:nth-child(even) .education-number {
+    left: -61px;
+    right: auto;
+}
+
+/* TEXT ANIMATION */
+
+.education-content>* {
+    opacity: 0;
+    transform: translateX(-20px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.education-content>*.show-animation {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* CONTENT */
+
+.education-content h2 {
+    color: #14496d;
+    font-size: 22px;
+    margin: 0 0 10px;
+}
+
+.education-content h3 {
+    color: #437fb1;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.education-content p {
+    color: #0f84a8;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 5px 0;
+}
+
+.education-icon {
+    font-size: 16px;
+    color: #1475a5;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+
+@media (max-width: 600px) {
+
+    .education-page {
+        padding: 35px 5%;
+    }
+
+    .education-header h1 {
+        font-size: 32px;
+    }
+
+    .education-header h3 {
+        font-size: 17px;
+    }
+
+    .education-timeline {
+        padding-left: 35px;
+        gap: 25px;
+        box-sizing: border-box;
+    }
+
+    .education-timeline::before {
+        left: 15px;
+    }
+
+    .education-card,
+    .education-card:nth-child(odd),
+    .education-card:nth-child(even) {
+        width: 100%;
+        align-self: stretch;
+        left: 0;
+        right: auto;
+        padding: 20px;
+    }
+
+    .education-number,
+    .education-card:nth-child(even) .education-number {
+        left: -51px;
+        right: auto;
+
+        width: 30px;
+        height: 30px;
+        font-size: 11px;
+    }
+
+    .education-content h2 {
+        font-size: 18px;
+    }
+
+    .education-content h3 {
+        font-size: 15px;
+    }
+
+}

@@ -1,0 +1,445 @@
+
+/* MAIN PROJECT SECTION */
+
+.projects {
+    width: 100%;
+    min-height: 100vh;
+    padding: 65px 6%;
+    box-sizing: border-box;
+    background: transparent;
+    color: #0a263b;
+}
+
+
+/* HEADER */
+
+.projects-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+
+
+
+
+
+
+
+
+.projects-header h1 {
+    font-size: 58px;
+    font-weight: 800;
+    color: #102d58;
+    margin: 0 0 8px;
+}
+
+.projects-header h1 span {
+    color: #087cae;
+}
+
+
+/* SUB HEADING */
+
+.projects-header h2 {
+    font-size: 25px;
+    color: #102d58;
+    margin: 0 0 12px;
+}
+
+
+/* DECORATIVE LINE */
+
+.heading-line {
+    width: 300px;
+    max-width: 80%;
+    height: 4px;
+
+    margin: 15px auto;
+
+    position: relative;
+
+    background: linear-gradient( 90deg,transparent,#087cae,transparent);
+}
+
+.heading-line span {
+    width: 13px;
+    height: 10px;
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: #087cae;
+    border: 3px solid #a5eaf1;
+    border-radius: 50%;
+}
+
+
+/* HEADER DESCRIPTION */
+
+.projects-header p {
+    color: #17415b;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+
+/* PROJECT CONTAINER */
+
+.projects-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+
+    align-items: stretch;
+}
+
+
+/* PROJECT CARD */
+
+.project-card {
+    min-width: 0;
+    padding: 13px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(195, 232, 241, 0.9);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 110, 180, 0.12),
+        inset 0 0 25px rgba(255, 255, 255, 0.4);
+
+    backdrop-filter: blur(15px);
+
+    box-sizing: border-box;
+}
+
+
+/* PROJECT IMAGE */
+
+.project-image {
+    width: 100%;
+    height: 190px;
+
+    display: block;
+
+    object-fit: cover;
+
+    border: 1px solid #087cae;
+    border-radius: 15px;
+
+    margin-bottom: 18px;
+}
+
+
+/* PROJECT TITLE */
+
+.project-card h3 {
+    color: #14496d;
+    font-size: 22px;
+    margin: 4px 0 10px;
+}
+
+
+/* PROJECT SUBTITLE */
+
+.project-card h4 {
+    color: #087cae;
+    font-size: 15px;
+    margin: 0 0 18px;
+}
+
+
+/* PROJECT DETAILS */
+
+.project-card p {
+    color: #17415b;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0 0 12px;
+}
+
+.project-card p b {
+    color: #14496d;
+}
+
+
+/* BUTTON CONTAINER */
+
+.project-links {
+    display: flex;
+    gap: 12px;
+
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+
+/* COMMON BUTTON */
+
+.project-links a {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 8px;
+
+    border-radius: 25px;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+}
+
+.project-links svg {
+    width: 18px;
+    height: 18px;
+}
+
+
+/* LIVE DEMO */
+
+.project-links .live-btn {
+    color: white;
+
+    background: linear-gradient(
+        120deg,
+        #08b9e9,
+        #087cae,
+        #14496d
+    );
+
+    border: 1px solid #087cae;
+
+    box-shadow: 0 5px 12px rgba(8, 124, 174, 0.2);
+}
+
+.project-links .live-btn:hover {
+    background: linear-gradient(
+        120deg,
+        #087cae,
+        #14496d
+    );
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 16px rgba(8, 124, 174, 0.3);
+}
+
+
+/* GITHUB */
+
+.project-links .github-btn {
+    color: #14496d;
+
+    background: rgba(255, 255, 255, 0.55);
+
+    border: 1.5px solid #087cae;
+}
+
+.project-links .github-btn:hover {
+    color: white;
+    background: #14496d;
+
+    transform: translateY(-3px);
+}
+
+
+/* CARD HOVER */
+
+.project-card.show-animation:hover {
+    transform: translateY(-8px);
+
+    background: rgba(210, 240, 247, 0.95);
+
+    border-color: #087cae;
+
+    box-shadow: 0 15px 30px rgba(20, 73, 109, 0.2);
+}
+
+
+/* SCROLL ANIMATION */
+
+.project-card {
+    opacity: 0;
+}
+
+.left-card {
+    transform: translateX(-80px);
+}
+
+.center-card {
+    transform: translateY(80px);
+}
+
+.right-card {
+    transform: translateX(80px);
+}
+
+.project-card.show-animation {
+    opacity: 1;
+    transform: translate(0, 0);
+
+    transition: opacity 1s ease,
+                transform 1s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+
+/* FOOTER */
+
+.projects-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    margin: 55px auto 0;
+}
+
+.projects-footer h2 {
+    color: #14496d;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.footer-line {
+    width: 120px;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #087cae
+    );
+}
+
+.footer-line:last-child {
+    background: linear-gradient(
+        90deg,
+        #087cae,
+        transparent
+    );
+}
+
+
+/* ROCKET */
+
+.rocket-icon {
+    position: absolute;
+    margin-top: 90px;
+
+    color: #087cae;
+}
+
+.rocket-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+
+
+@media (max-width: 950px) {
+
+    .projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .projects {
+        padding: 45px 5%;
+    }
+
+    .projects-header h1 {
+        font-size: 38px;
+    }
+
+    .projects-header h2 {
+        font-size: 20px;
+    }
+
+    .projects-header p {
+        font-size: 13px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .project-card {
+        padding: 16px;
+    }
+
+    .project-image {
+        height: 200px;
+    }
+
+    .projects-footer {
+        gap: 10px;
+    }
+
+    .projects-footer h2 {
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    .footer-line {
+        width: 35px;
+    }
+
+    .rocket-icon {
+        margin-top: 75px;
+    }
+
+}
+
+
+
+
+@media (max-width: 380px) {
+
+    .project-links {
+        gap: 7px;
+    }
+
+    .project-links a {
+        font-size: 11px;
+        padding: 11px 5px;
+    }
+
+    .project-card h3 {
+        font-size: 19px;
+    }
+
+}
