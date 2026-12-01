@@ -5,7 +5,7 @@ import Home from "./pages/home.jsx";
 import About from "./pages/About.jsx";
 import Skills from './pages/Skills.jsx';
 import Education from './pages/Education.jsx';
-import Projects from './pages/projects.jsx';
+import Projects from './pages/Projects.jsx';
 import Contact from './pages/Contact.jsx';
 
 function App() {
