@@ -24,7 +24,6 @@
     box-sizing: border-box;
     background: rgba(195, 232, 241, 0.9);
     border: 1px solid rgba(255, 255, 255, 0.9);
-
     border-radius: 28px;
 
     box-shadow:
@@ -39,6 +38,7 @@
 .left-box:hover {
     transform: translateY(-4px);
 }
+
 
 /* HEADINGS */
 
@@ -91,24 +91,17 @@
     display: flex;
     align-items: center;
     gap: 16px;
-
     padding: 14px 15px;
-
     background: rgba(255, 255, 255, 0.35);
-
     border: 1px solid rgba(255, 255, 255, 0.8);
     border-radius: 17px;
-
     text-decoration: none;
-
     transition: all 0.3s ease;
 }
 
 .contact-link:hover {
     transform: translateY(-4px);
-
     background: rgba(255, 255, 255, 0.65);
-
     box-shadow: 0 8px 20px rgba(20, 73, 109, 0.15);
 }
 
@@ -119,14 +112,10 @@
     width: 52px;
     height: 52px;
     min-width: 52px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     color: rgb(16, 101, 180);
-
-
     border-radius: 13px;
 }
 
@@ -162,15 +151,11 @@
 .arrow-icon {
     width: 30px;
     height: 30px;
-    
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     color: rgb(65, 125, 236);
     border-radius: 50%;
-
     transition: all 0.3s ease;
 }
 
@@ -189,9 +174,7 @@
 .contact-tagline {
     margin-top: 28px;
     padding: 10px 0;
-
     text-align: center;
-
     color: #14496d;
     font-size: 18px;
     font-weight: 600;
@@ -214,7 +197,6 @@
 
 .contact-form {
     margin-top: 25px;
-
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -233,7 +215,6 @@
     display: flex;
     align-items: center;
     gap: 9px;
-
     color: #0c2638;
     font-size: 14px;
     font-weight: 500;
@@ -252,21 +233,14 @@
 .contact-form textarea {
     width: 100%;
     padding: 13px 14px;
-
     box-sizing: border-box;
-
     background: rgba(255, 255, 255, 0.45);
-
     color: #0a263b;
-
     border: 1px solid #7895a5;
     border-radius: 10px;
-
     outline: none;
-
     font-family: inherit;
     font-size: 14px;
-
     transition: all 0.3s ease;
 }
 
@@ -278,9 +252,7 @@
 .contact-form input:focus,
 .contact-form textarea:focus {
     border-color: #087cae;
-
     background: rgba(255, 255, 255, 0.75);
-
     box-shadow: 0 0 0 3px rgba(8, 124, 174, 0.12);
 }
 
@@ -293,18 +265,35 @@
 }
 
 
+/* SUCCESS / ERROR MESSAGE */
+
+.contact-form .contact-status {
+    padding: 10px 13px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-form .contact-status.success {
+    color: #087443;
+    background: rgba(34, 197, 94, 0.12);
+}
+
+.contact-form .contact-status.error {
+    color: #b42318;
+    background: rgba(239, 68, 68, 0.12);
+}
+
+
 /* SEND BUTTON */
 
 .contact-box .send-button {
     width: 100%;
-
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
-
     padding: 15px 22px;
-
     color: white;
 
     background: linear-gradient(
@@ -316,15 +305,12 @@
 
     border: none;
     border-radius: 12px;
-
     cursor: pointer;
-
     font-size: 15px;
     font-weight: 700;
     letter-spacing: 0.4px;
 
     box-shadow: 0 7px 18px rgba(8, 124, 174, 0.22);
-
     transition: all 0.3s ease;
 }
 
@@ -333,9 +319,8 @@
     height: 20px;
 }
 
-.contact-box .send-button:hover {
+.contact-box .send-button:hover:not(:disabled) {
     transform: translateY(-4px);
-
     box-shadow: 0 10px 24px rgba(8, 124, 174, 0.35);
 
     background: linear-gradient(
@@ -347,6 +332,11 @@
 
 .contact-box .send-button:active {
     transform: translateY(0);
+}
+
+.contact-box .send-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
 }
 
 
@@ -393,9 +383,7 @@
 .right-box.contact-card.show:hover,
 .left-box.contact-card.show:hover {
     transform: translateY(-4px);
-    
     border: 1px solid rgba(11, 101, 153, 0.9);
-
     border-radius: 28px;
 
     box-shadow:
@@ -404,6 +392,10 @@
 
     backdrop-filter: blur(15px);
 }
+
+
+/* TABLET */
+
 @media (max-width: 850px) {
 
     .contact-box {

@@ -1,4 +1,7 @@
-import { useEffect, useRef } from "react";
+
+import { useEffect, useRef, useState } from "react";
+
+import emailjs from "@emailjs/browser";
 
 import {
     Mail,
@@ -17,6 +20,13 @@ import "./Contact.css";
 export default function Contact() {
 
     const contactRef = useRef(null);
+    const formRef = useRef(null);
+
+    const [loading, setLoading] = useState(false);
+    const [status, setStatus] = useState("");
+    const [success, setSuccess] = useState(false);
+
+    // SCROLL ANIMATION
 
     useEffect(() => {
 
@@ -43,6 +53,53 @@ export default function Contact() {
         return () => observer.disconnect();
 
     }, []);
+
+
+    // SEND EMAIL FUNCTION
+
+    const sendEmail = (e) => {
+
+        e.preventDefault();
+
+        setLoading(true);
+        setStatus("");
+
+        const serviceID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+        const templateID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+        const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+        emailjs.sendForm(
+            serviceID,
+            templateID,
+            formRef.current,
+            {
+                publicKey: publicKey
+            }
+        )
+        .then(() => {
+
+            setSuccess(true);
+            setStatus("Message sent successfully! Thank you for contacting me.");
+
+            formRef.current.reset();
+
+        })
+        .catch((error) => {
+
+            console.error("Email sending error:", error);
+
+            setSuccess(false);
+            setStatus("Message sending failed. Please try again.");
+
+        })
+        .finally(() => {
+
+            setLoading(false);
+
+        });
+
+    };
+
 
     return (
 
@@ -149,7 +206,7 @@ export default function Contact() {
                     >
 
                         <span className="contact-icon">
-                            <FaLinkedin/>
+                            <FaLinkedin />
                         </span>
 
                         <span className="contact-info">
@@ -185,7 +242,14 @@ export default function Contact() {
                     Have a question or an opportunity? Contact me.
                 </p>
 
-                <div className="contact-form">
+
+                {/* EMAIL FORM */}
+
+                <form
+                    className="contact-form"
+                    ref={formRef}
+                    onSubmit={sendEmail}
+                >
 
                     {/* NAME */}
 
@@ -198,7 +262,9 @@ export default function Contact() {
 
                         <input
                             type="text"
+                            name="user_name"
                             placeholder="Enter your name"
+                            required
                         />
 
                     </div>
@@ -215,7 +281,9 @@ export default function Contact() {
 
                         <input
                             type="email"
+                            name="user_email"
                             placeholder="Enter your email"
+                            required
                         />
 
                     </div>
@@ -232,7 +300,9 @@ export default function Contact() {
 
                         <input
                             type="text"
+                            name="subject"
                             placeholder="Enter subject"
+                            required
                         />
 
                     </div>
@@ -248,25 +318,45 @@ export default function Contact() {
                         </label>
 
                         <textarea
+                            name="message"
                             placeholder="Write your message..."
+                            required
                         ></textarea>
 
                     </div>
+
+
+                    {/* SUCCESS / ERROR MESSAGE */}
+
+                    {status && (
+
+                        <p
+                            className={`contact-status ${
+                                success ? "success" : "error"
+                            }`}
+                            role="status"
+                        >
+                            {status}
+                        </p>
+
+                    )}
 
 
                     {/* SEND BUTTON */}
 
                     <button
                         className="send-button contact-item"
-                        type="button"
+                        type="submit"
+                        disabled={loading}
                     >
 
                         <Send />
-                        Send Message
+
+                        {loading ? "Sending..." : "Send Message"}
 
                     </button>
 
-                </div>
+                </form>
 
             </div>
 
