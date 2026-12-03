@@ -47,7 +47,13 @@ export default function Skills() {
     return (
         <div className="skills-page" ref={skillRef}>
 
-            <h1>My Skills</h1>
+            <div className="skills-header">
+
+                <h1>
+                    My <span>Skills</span>
+                </h1>
+
+            </div>
 
 
             <div className="skill-row">
@@ -157,21 +163,21 @@ export default function Skills() {
                 <div className="skill-logos">
 
                     <div className="logo-item text-logo">
-                        <img src={git}/> 
+                        <img src={git} />
                         <p>Git</p>
                     </div>
 
                     <div className="logo-item text-logo">
-                        <img src={github}/> 
+                        <img src={github} />
                         <p>GitHub</p>
                     </div>
 
                     <div className="logo-item text-logo">
-                        <img src={vercel}/>
+                        <img src={vercel} />
                         <p>Vercel</p>
                     </div>
 
-                    
+
 
                 </div>
 
@@ -195,17 +201,17 @@ export default function Skills() {
                 <div className="skill-logos">
 
                     <div className="logo-item">
-                        <img src={gpt}/>
+                        <img src={gpt} />
                         <p>GPT</p>
                     </div>
 
                     <div className="logo-item">
-                        <img  src={meta}/>
+                        <img src={meta} />
                         <p>LLaMA</p>
                     </div>
 
                     <div className="logo-item">
-                        <img src={gemini}/>
+                        <img src={gemini} />
                         <p>Gemini</p>
                     </div>
 

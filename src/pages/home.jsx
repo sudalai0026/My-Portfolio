@@ -79,7 +79,7 @@ export default function Home() {
                     <h4>HELLO! I'M</h4>
 
                     <h1>
-                        Sudalaimani<span>.</span>
+                        Sudalaimani A<span>.</span>
                     </h1>
 
                     <div className="word-slider">

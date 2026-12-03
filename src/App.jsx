@@ -1,5 +1,6 @@
 
 import './App.css'
+import Footer from "./components/Footer";
 import Navbar from './components/navbar.jsx';
 import Home from "./pages/home.jsx";
 import About from "./pages/About.jsx";
@@ -38,6 +39,9 @@ function App() {
         <Contact />
       </section>
 
+ <section id="contact">
+        <Footer />
+      </section>
     </>
   )
 }

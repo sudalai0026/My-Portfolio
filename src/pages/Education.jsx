@@ -41,13 +41,21 @@ export default function Education() {
 
         <section className="education-page" ref={educationRef}>
 
-            <div className="education-header">
+            <div className="skills-header">
 
-                <h1>My Education</h1>
-
+                <h1>
+                    My <span>Education</span>
+                </h1>
                 <h3>Academic Background & Learning Journey</h3>
 
             </div>
+            
+
+              
+
+                
+
+           
 
 
             <div className="education-timeline">

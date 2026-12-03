@@ -19,7 +19,7 @@ export default function Navbar() {
 
             <a href="#home" className="nav-brand">
                
-                <span>SUDALAIMANI.web</span>
+                <span>SUDALAIMANI A</span>
             </a>
 
             <div className="nav-menu">

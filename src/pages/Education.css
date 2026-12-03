@@ -1,3 +1,22 @@
+
+.skills-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.skills-header h1 {
+    font-size: 50px;
+    font-weight: 600;
+    color: #102d58;
+    margin: 0 0 8px;
+}
+
+.skills-header h1 span {
+    color: #087cae;
+}
+.skills-header h3{
+    color: #2380a8;
+}
 .education-page {
     width: 100%;
     min-height: 100vh;
